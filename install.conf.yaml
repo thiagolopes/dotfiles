@@ -97,6 +97,7 @@
     ~/.gitignore:                       ./meta/configs/gitignore
     ~/.config/kitty/kitty.conf:         ./meta/configs/kitty
     ~/.config/ghostty/config:           ./meta/configs/ghostty
+    ~/.config/mpv/mpv.conf:             ./meta/configs/mpv
 
     ~/.config/sway/config:              ./meta/configs/sway
     ~/.config/foot/foot.ini:            ./meta/configs/foot
